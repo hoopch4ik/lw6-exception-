@@ -1,0 +1,15 @@
+{
+    "name": "hoopch4ik/bank-app",
+    "autoload": {
+        "psr-4": {
+            "Bank\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Nikita",
+            "email": "nikitahalturinzak@gmail.com"
+        }
+    ],
+    "require": {}
+}
